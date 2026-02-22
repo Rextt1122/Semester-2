@@ -1,0 +1,20 @@
+        body {
+            background-image: url("bg.jpg");
+        }
+
+        h1 {
+            color: white;
+            text-align: center;
+            background-color: rgb(169, 46, 44);
+        }
+
+        p {
+            font-family: verdana;
+            font-size: 19px;
+            color: rgb(66, 147, 35);
+            background-color: rgb(35, 40, 28);
+        }
+
+        div {
+            background-color: white;
+        }

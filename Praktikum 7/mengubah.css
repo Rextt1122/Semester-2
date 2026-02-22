@@ -1,0 +1,40 @@
+body {
+    background-color: burlywood;
+    margin: 10px auto;
+    width: 750px;
+}
+
+header {
+    height: 120px;
+    background-color: wheat;
+}
+
+.topnav  {
+    overflow: hidden;
+    background-color: peru;
+}
+
+.topnav a {
+    float: left;
+    display: block;
+    color: blanchedalmond;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.topnav a:hover {
+    background-color: burlywood;
+    color: black;
+}
+
+.content {
+    height: 450px;
+    background-color: wheat;
+}
+
+footer {
+    clear: both;
+    height: 20px;
+    background-color: saddlebrown;
+}

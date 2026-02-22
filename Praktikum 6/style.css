@@ -1,0 +1,33 @@
+.box {
+    border: 2px solid red;
+    padding: 15px;
+    margin-bottom: 10px;
+    font-family: sans-serif;
+    font-size: 13px;
+    line-height: 1.4;
+    text-align: justify;
+}
+
+.tipe-1 {
+    border-radius: 0px;
+}
+
+.tipe-2 {
+    border-radius: 10px;
+}
+
+.tipe-3 {
+    border-radius: 50px;
+}
+
+.tipe-4 {
+    border-radius: 80px;
+}
+
+.tipe-5 {
+    border-radius: 20px 5px 20px;
+}
+
+.tipe-6 {
+    border-radius: 5px 20px 5px;
+}

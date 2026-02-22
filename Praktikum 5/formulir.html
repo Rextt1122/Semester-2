@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Form Registrasi</title>
+</head>
+
+<body>
+    <h3>Formulir Pendaftaran</h3>
+
+    <form>
+    <fieldset style="width: 600px;">
+        <legend>Silakan isi form ini</legend>
+
+        <table cellpadding="8">
+
+            <tr>
+                <td>NIK</td>
+                <td>
+                    <input type="text"
+                           name="nik"
+                           pattern="[0-9]{16}"
+                           maxlength="16"
+                           placeholder="Masukkan 16 digit NIK"
+                           required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Nama</td>
+                <td>
+                    <input type="text"
+                           name="nama"
+                           placeholder="Masukkan nama lengkap"
+                           required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Jenis Kelamin</td>
+                <td>
+                    <input type="radio" name="jk" value="Laki-laki" required> Laki-laki
+                    <input type="radio" name="jk" value="Perempuan"> Perempuan
+                </td>
+            </tr>
+
+            <tr>
+                <td>Tanggal Lahir</td>
+                <td>
+                    <input type="date"
+                           name="tgl_lahir"
+                           max="2009-12-31"
+                           required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Agama</td>
+                <td>
+                    <select name="agama" required>
+                        <option value="">-- Pilih Agama --</option>
+                        <option>Islam</option>
+                        <option>Protestan</option>
+                        <option>Katolik</option>
+                        <option>Hindu</option>
+                        <option>Budha</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Tinggi Badan</td>
+                <td>
+                    <input type="number"
+                           name="tinggi"
+                           min="130"
+                           max="210"
+                           placeholder="130 - 210 cm"
+                           required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Hobi</td>
+                <td>
+                    <input type="checkbox" name="hobi[]" value="Membaca"> Membaca
+                    <input type="checkbox" name="hobi[]" value="Mendaki"> Mendaki
+                    <input type="checkbox" name="hobi[]" value="Olahraga"> Olahraga
+                </td>
+            </tr>
+
+            <tr>
+                <td>Telepon</td>
+                <td>
+                    <input type="text"
+                           name="telepon"
+                           pattern="08[0-9]{9,11}"
+                           maxlength="13"
+                           placeholder="08xxxxxxxxxx"
+                           style="width: 220px;"
+                           required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Email</td>
+                <td>
+                    <input type="email"
+                           name="email"
+                           placeholder="contoh@email.com"
+                           style="width: 220px;"
+                           required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Alamat Lengkap</td>
+                <td>
+                    <textarea name="alamat"
+                              rows="4"
+                              cols="30"
+                              placeholder="Masukkan alamat lengkap"
+                              required></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Username</td>
+                <td>
+                    <input type="username"
+                           name="username"
+                           minlength="6"
+                           required>
+                </td>
+            </tr>
+                <td>Password</td>
+                <td>
+                    <input type="password"
+                           name="password"
+                           minlength="6"
+                           required>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Cancel">
+                </td>
+            </tr>
+
+        </table>
+    </fieldset>
+</form>
